@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hospital Alerts</string>
+    <string name="notification_channel_critical">Critical Medical Alerts</string>
+    <string name="notification_channel_regular">Regular Hospital Alerts</string>
+    <string name="notification_channel_info">Information</string>
+    <string name="action_acknowledge">Acknowledge</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="no_alerts">No Alerts</string>
+    <string name="you_are_caught_up">You\'re all caught up!</string>
+    <string name="error_loading_alerts">Error loading alerts</string>
+    <string name="permission_required">Notification permission is required</string>
+</resources>
